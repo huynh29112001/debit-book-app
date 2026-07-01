@@ -1,0 +1,37 @@
+name: debit_book
+description: A cross-platform (iOS + Android) loan tracking app with due-date reminders
+
+environment:
+  sdk: ^3.5.0
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.4.0
+  path: ^1.9.0
+  flutter_local_notifications: ^18.0.0
+  timezone: ^0.10.0
+  intl: ^0.19.0
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  sqflite_common_ffi: ^2.3.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+# App launcher icon ("avatar") generated from the 1024px master logo.
+# Run: dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  # iOS forbids alpha; flatten transparent rounded corners onto the logo's
+  # dark background so iOS can apply its own rounded mask cleanly.
+  remove_alpha_ios: true
+  background_color_ios: "#000000"
